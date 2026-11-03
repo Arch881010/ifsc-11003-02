@@ -1,0 +1,361 @@
+/* Generic should be applied to everything */
+html {
+    box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+img {
+    display: block;
+    height: auto;
+    max-width: 100%;
+}
+
+/* Skip link utility: hidden until focused */
+.visually-hidden {
+    border: 0;
+    clip: rect(0, 0, 0, 0);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+}
+
+/* Style */
+body {
+    background-color: black;
+    background-image: url("../../assets/img/mars.png");
+    background-position: center center;
+    background-repeat: repeat;
+    color: white;
+    font-family: "Roboto", sans-serif;
+    margin: 0px;
+}
+
+header.primary {
+    background-color: #300000;
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 1px 1px #000000;
+    padding: 40px;
+    /* Longform */
+    padding-top: 40px;
+    padding-right: 40px;
+    padding-bottom: 40px;
+    padding-left: 40px;
+    padding: 40px 40px 20px 40px;
+    padding: 20px 40px;
+}
+
+header.primary a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+header.primary h1 {
+    font-size: 2.6rem;
+    margin: 0;
+}
+
+header.primary p.subtitle {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin: 10px 0 20px;
+    letter-spacing: -1px;
+}
+
+nav.primary ul {
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav.primary ul li {
+    list-style-type: none;
+    flex: 1;
+}
+
+nav.primary li {
+    list-style: none;
+}
+
+nav.primary ul li a:link {
+    background-color: rgba(0, 0, 0, .4);
+    padding: 5px 7.5px;
+    display: block;
+    border: 1px solid #000;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+nav.primary ul li a:hover {
+    background-color: rgba(0, 0, 0, .8);
+}
+
+nav.primary ul {
+    flex-direction: column;
+    gap: 10px;
+}
+
+header.primary {
+    border-bottom: 1px solid white;
+}
+
+footer.primary {
+    background-color: #3b638b;
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 1px 1px #000000;
+    padding: 0;
+}
+
+footer.primary > * {
+    margin: 0;
+}
+
+
+a:visited {
+    border-color: black;
+}
+
+#content h2 {
+    color: #ffffff;
+    border-bottom: 2px dotted #9b4343;
+}
+
+#blog {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+    border-bottom: 1px solid honeydew;
+}
+
+#blog h2 {
+    flex: 0 0 100%
+}
+
+#blog figure {
+    margin: 0;
+}
+
+#blog .post {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+    padding: 15px;
+    font-size: 1.3rem;
+    flex: 1;
+}
+
+#blog time.post-date,
+#blog figcaption {
+    text-transform: lowercase;
+}
+
+#practice h2 {
+    color: white;
+    border-bottom: 1px dotted #172635;
+}
+
+#practice a:link, #practice a:visited {
+    color: #3b638b;
+}
+
+#practice {
+    line-height:1.6;
+}
+
+
+.post figure {
+    margin: 0;
+}
+
+aside[aria-label="Sidebar"] {
+    background-color: #172635;
+    color: #ffffff;
+    padding: 40px 0;
+}
+
+aside div.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 23px;
+}
+
+aside div.container a {
+    color: beige;
+}
+
+aside div.container a:last-child {
+    display: block;
+    margin-top: 10px;
+    text-align: right;
+}
+
+aside .widget footer {
+    display: none;
+}
+
+#blog {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-bottom: 40px;
+  margin-bottom: 40px;
+  border-bottom: 4px double #ccc;
+  margin-top: 40px;
+  border-top: 4px double #ccc;
+}
+
+#blog figure {
+  margin: 0;
+}
+
+#blog .post {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+  padding: 10px;
+  font-size: 0.8rem;
+  flex: 1;
+}
+
+#blog h2 {
+  flex: 0 0 100%;
+}
+
+#blog time.post-date,
+#blog figcaption {
+  text-transform: uppercase;
+  font-size: 0.6rem;
+}
+
+#blog a {
+  color: #3b638b;
+}
+
+#practice h2 {
+  color: #3b638b;
+  border-bottom: 1px dotted #cccccc;
+}
+
+#practice h3 {
+  border-left: 7.5px solid #3b638b;
+  padding: 5px 0 5px 10px;
+}
+
+#practice a:link,
+#practice a:visited {
+  color: #3b638b;
+}
+
+#practice {
+  line-height: 1.6;
+}
+
+#practice table {
+  border: 1px solid #cccccc;
+  width: 100%;
+  border-collapse: collapse;
+}
+#practice caption {
+  font-weight: bold;
+  margin: 10px;
+  font-size: 1.3rem;
+}
+#practice th {
+  background-color: #172635;
+  color:#ffffff;
+  padding:7.5px;
+}
+
+#practice tr:nth-child(even){
+background-color: rgba(0, 0, 0, 0.1); 
+}
+
+#practice tr:hover{
+  background-color: rgba(0, 0, 0, 0.3); 
+}
+
+#practice td:nth-child(n+2){
+  text-align:right;
+}
+
+#practice td {
+  border: 1px solid #cccccc;
+  padding:5px;
+}
+
+#practice ol{
+  list-style-type:lower-roman;
+}
+
+#practice ul ul li:nth-child(2){
+    color:red;
+}
+
+#practice dt{
+  font-weight:bold;
+
+}
+#practice dd{
+margin:0;
+}
+
+dd + dt{
+ margin-top:20px;
+}
+
+#practice blockquote{
+  border: 4px double #c0c0c0;
+  padding:20px 40px;
+  margin:40px 80px;
+  border-radius:30px 0;
+  background-color: #3b638b;
+  color:#fff;
+  text-shadow:1px 1px #000;
+}
+
+#practice blockquote cite{
+  display:block;
+  text-align:right;
+  margin-top:20px;
+  font-size:.7rem;
+}
+
+
+/* Classes */
+
+.container {
+    width: 80vw;
+    max-width: 960px;
+    margin: 40px auto;
+}
+
+
+
+/* --------- Media Queries ----------- */
+
+@media screen and (max-width:500px) {
+
+    nav.primary ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .container {
+        width: 90vw;
+    }
+
+}
