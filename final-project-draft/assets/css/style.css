@@ -1,0 +1,272 @@
+/* Generic should be applied to everything */
+html {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  background-color: #120b0b;
+  background-image: url("../../assets/img/mars.png");
+  background-position: center;
+  background-repeat: repeat;
+  color: #ffffff;
+  font-family: "Roboto", Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+}
+
+img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+
+a {
+  color: #f0b37e;
+}
+
+a:hover,
+a:focus {
+  color: #ffffff;
+}
+
+/* Skip link utility: hidden until focused */
+.visually-hidden {
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.visually-hidden:focus {
+  background: #ffffff;
+  clip: auto;
+  clip-path: none;
+  color: #300000;
+  height: auto;
+  left: 1rem;
+  padding: 0.5rem 1rem;
+  top: 1rem;
+  width: auto;
+  z-index: 1;
+}
+
+/* Classes */
+.container {
+  margin: 2rem auto;
+  max-width: 960px;
+  width: min(90vw, 960px);
+}
+
+/* Style */
+/* Shared heading treatment */
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+  text-align: center;
+}
+
+h2 {
+  border-bottom: 2px dotted #d9956b;
+  padding-bottom: 0.5rem;
+}
+
+/* Site header and navigation */
+header.primary {
+  background: rgba(48, 0, 0, 0.94);
+  border-bottom: 1px solid #f0b37e;
+  padding: 2rem 1rem 1.5rem;
+  text-align: center;
+  text-shadow: 1px 1px #000000;
+  /* Longform */
+}
+
+header.primary h1 {
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  margin: 0;
+}
+
+header.primary h1 a {
+  align-items: center;
+  display: inline-flex;
+  gap: 0.75rem;
+}
+
+.site-icon {
+  display: inline-block;
+  height: 48px;
+  width: 48px;
+}
+
+header.primary a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+header.primary p.subtitle {
+  font-size: 1.15rem;
+  font-weight: bold;
+  margin: 0.5rem 0 1.5rem;
+}
+
+nav.primary {
+  margin: 0 auto;
+}
+
+nav.primary ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav.primary li {
+  flex: 1 1 140px;
+}
+
+nav.primary a {
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid #f0b37e;
+  border-radius: 0.5rem;
+  display: block;
+  padding: 0.4rem 0.75rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav.primary a:hover,
+nav.primary a:focus {
+  background: #f0b37e;
+  color: #000000;
+}
+
+/* Main content */
+main.container {
+  background: rgba(18, 11, 11, 0.88);
+  border-radius: 0.5rem;
+  padding: 1rem clamp(1rem, 3vw, 2rem);
+}
+
+#content {
+  margin-bottom: 3rem;
+}
+
+#content h2 {
+  color: #ffffff;
+}
+
+/* Reusable post cards */
+#blog {
+  border-bottom: 4px double #cccccc;
+  border-top: 4px double #cccccc;
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 2rem 0 3rem;
+  padding: 2rem 0;
+}
+
+#blog > h2 {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+#blog .post {
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(240, 179, 126, 0.45);
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+  padding: 1rem;
+}
+
+#blog .post > header {
+  text-align: center;
+}
+
+#blog .post h3 {
+  font-size: 1.25rem;
+}
+
+#blog figure {
+  margin: 1rem 0;
+}
+
+#blog figure img {
+  margin: 0 auto;
+}
+
+#blog time.post-date,
+#blog figcaption {
+  display: block;
+  font-size: 0.75rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+#blog .post-meta {
+  border-top: 1px solid rgba(240, 179, 126, 0.45);
+  font-size: 0.9rem;
+  padding-top: 0.75rem;
+}
+
+/* Sidebar and footer */
+aside[aria-label="Sidebar"] {
+  background: #172635;
+  padding: 2rem 0;
+}
+
+aside div.container {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(2, 1fr);
+  margin: 0 auto;
+}
+
+aside .widget {
+  text-align: center;
+}
+
+aside .widget h2 {
+  border-bottom: 1px dotted #cccccc;
+  font-size: 1.25rem;
+}
+
+aside div.container a {
+  color: #f0d7b8;
+}
+
+aside .widget footer {
+  display: none;
+}
+
+footer.primary {
+  background: #300000;
+  border-top: 1px solid #f0b37e;
+  padding: 1rem;
+  text-align: center;
+}
+
+footer.primary p {
+  margin: 0;
+}
+
+/* --------- Media Queries ----------- */
+@media screen and (max-width: 700px) {
+  #blog,
+  aside div.container {
+    grid-template-columns: 1fr;
+  }
+}
