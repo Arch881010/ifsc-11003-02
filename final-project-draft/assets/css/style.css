@@ -1,4 +1,3 @@
-/* Generic should be applied to everything */
 html {
   box-sizing: border-box;
   scroll-behavior: smooth;
@@ -13,12 +12,14 @@ html {
 body {
   background-color: #120b0b;
   background-image: url("../../assets/img/mars.png");
-  background-position: center;
+  background-position: center top;
   background-repeat: repeat;
+  background-size: 250% auto;
   color: #ffffff;
   font-family: "Roboto", Arial, sans-serif;
   line-height: 1.6;
   margin: 0;
+  min-width: 320px;
 }
 
 img {
@@ -36,7 +37,60 @@ a:focus {
   color: #ffffff;
 }
 
-/* Skip link utility: hidden until focused */
+table {
+  border-collapse: collapse;
+  margin: 1.5rem 0 2rem;
+  width: 100%;
+}
+
+caption {
+  color: #f0d7b8;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  text-align: left;
+}
+
+th,
+td {
+  border: 1px solid rgba(240, 179, 126, 0.45);
+  padding: 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  background: #5a2118;
+  color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+  background: rgba(240, 179, 126, 0.08);
+}
+
+blockquote {
+  background: rgba(90, 33, 24, 0.45);
+  border-left: 4px solid #f0b37e;
+  margin: 2rem 0;
+  padding: 1rem 1.25rem;
+}
+
+blockquote cite {
+  display: block;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+dt {
+  color: #f0d7b8;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+dd {
+  margin-left: 1.25rem;
+}
+
 .visually-hidden {
   clip: rect(0 0 0 0);
   clip-path: inset(50%);
@@ -60,36 +114,69 @@ a:focus {
   z-index: 1;
 }
 
+.reading-progress {
+  appearance: none;
+  background: rgba(48, 0, 0, 0.96);
+  border: 0;
+  height: 0.35rem;
+  left: 0;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.reading-progress::-webkit-progress-bar {
+  background: rgba(48, 0, 0, 0.96);
+}
+
+.reading-progress::-webkit-progress-value {
+  background: #f0b37e;
+}
+
+.reading-progress::-moz-progress-bar {
+  background: #f0b37e;
+}
+
 /* Classes */
 .container {
-  margin: 2rem auto;
+  margin: 0 auto;
   max-width: 960px;
   width: min(90vw, 960px);
 }
 
-/* Style */
-/* Shared heading treatment */
 h1,
 h2,
 h3,
 h4 {
   line-height: 1.2;
+}
+
+h1 {
   text-align: center;
 }
 
 h2 {
   border-bottom: 2px dotted #d9956b;
+  margin: 0 0 1.25rem;
   padding-bottom: 0.5rem;
 }
 
-/* Site header and navigation */
+h3 {
+  color: #f0d7b8;
+  margin-top: 2rem;
+}
+
+h4 {
+  margin-top: 2rem;
+}
+
 header.primary {
   background: rgba(48, 0, 0, 0.94);
   border-bottom: 1px solid #f0b37e;
-  padding: 2rem 1rem 1.5rem;
+  padding: 1.75rem 1rem 1.5rem;
   text-align: center;
   text-shadow: 1px 1px #000000;
-  /* Longform */
 }
 
 header.primary h1 {
@@ -153,29 +240,30 @@ nav.primary a:focus {
   color: #000000;
 }
 
-/* Main content */
 main.container {
   background: rgba(18, 11, 11, 0.88);
   border-radius: 0.5rem;
-  padding: 1rem clamp(1rem, 3vw, 2rem);
+  margin: 2rem auto;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
 }
 
 #content {
-  margin-bottom: 3rem;
+  border-bottom: 1px solid rgba(240, 179, 126, 0.35);
+  margin-bottom: 2.5rem;
+  padding-bottom: 2rem;
 }
 
 #content h2 {
   color: #ffffff;
 }
 
-/* Reusable post cards */
 #blog {
-  border-bottom: 4px double #cccccc;
-  border-top: 4px double #cccccc;
+  border-bottom: 1px solid rgba(240, 179, 126, 0.45);
+  border-top: 1px solid rgba(240, 179, 126, 0.45);
   display: grid;
-  gap: 1.25rem;
+  gap: 1.5rem;
   grid-template-columns: repeat(3, 1fr);
-  margin: 2rem 0 3rem;
+  margin: 2.5rem 0 0;
   padding: 2rem 0;
 }
 
@@ -185,10 +273,12 @@ main.container {
 }
 
 #blog .post {
-  background: rgba(0, 0, 0, 0.35);
+  background: rgba(0, 0, 0, 0.42);
   border: 1px solid rgba(240, 179, 126, 0.45);
   border-radius: 0.5rem;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
   padding: 1rem;
 }
 
@@ -198,6 +288,7 @@ main.container {
 
 #blog .post h3 {
   font-size: 1.25rem;
+  margin: 1rem 0;
 }
 
 #blog figure {
@@ -216,16 +307,20 @@ main.container {
   text-transform: uppercase;
 }
 
+#blog .post p {
+  flex-grow: 1;
+}
+
 #blog .post-meta {
   border-top: 1px solid rgba(240, 179, 126, 0.45);
   font-size: 0.9rem;
+  margin-top: 1rem;
   padding-top: 0.75rem;
 }
 
-/* Sidebar and footer */
 aside[aria-label="Sidebar"] {
-  background: #172635;
-  padding: 2rem 0;
+  background: rgba(23, 38, 53, 0.96);
+  padding: 2.5rem 0;
 }
 
 aside div.container {
@@ -236,12 +331,13 @@ aside div.container {
 }
 
 aside .widget {
-  text-align: center;
+  text-align: left;
 }
 
 aside .widget h2 {
   border-bottom: 1px dotted #cccccc;
   font-size: 1.25rem;
+  text-align: left;
 }
 
 aside div.container a {
@@ -253,7 +349,7 @@ aside .widget footer {
 }
 
 footer.primary {
-  background: #300000;
+  background: rgba(48, 0, 0, 0.96);
   border-top: 1px solid #f0b37e;
   padding: 1rem;
   text-align: center;
@@ -265,8 +361,31 @@ footer.primary p {
 
 /* --------- Media Queries ----------- */
 @media screen and (max-width: 700px) {
+  .container {
+    width: min(92vw, 960px);
+  }
+
+  main.container {
+    margin: 1rem auto;
+  }
+
   #blog,
   aside div.container {
     grid-template-columns: 1fr;
+  }
+
+  table {
+    font-size: 0.9rem;
+  }
+
+  th,
+  td {
+    padding: 0.55rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
