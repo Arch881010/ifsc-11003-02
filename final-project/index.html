@@ -4,284 +4,166 @@
 <head>
   <title>Final | IFSC 11003 | Autumn Archer</title>
   <meta charset="UTF-8" />
-  <meta name="description" content="Keyword rich narrative on site purpose" />
-  <meta name="author" content="Student Name" />
+  <meta name="description" content="Compare the Spirit, Curiosity, and Perseverance rover missions and learn what their discoveries reveal about Mars." />
+  <meta name="author" content="Autumn Archer" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
 
   <!-- Style Sheet -->
   <link href="assets/css/style.css" rel="stylesheet" />
+  <script src="assets/js/site.js" defer></script>
 </head>
 
 <body>
   <a class="visually-hidden" href="#main-content">Skip to main content</a>
   <header class="primary">
-    <h1><a href="index.html">NASA Mars Rovers</a></h1>
-    <p class="subtitle">The introductory page</p>
+    <h1>
+      <a href="index.html">
+        <img class="site-icon" src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg"
+          alt="NASA logo" />
+        Mars Rovers
+      </a>
+    </h1>
+    <p class="subtitle">Exploring the Red Planet, one mission at a time</p>
     <nav class="primary container" aria-label="Primary">
       <ul>
-        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html" aria-current="page">Home</a></li>
         <li><a href="spirit.html">Spirit</a></li>
         <li><a href="curiosity.html">Curiosity</a></li>
       </ul>
     </nav>
   </header>
   <main id="main-content" class="container">
-
-    <section id="content">
-      <h2>Introduction to Web Design</h2>
+    <section class="intro" aria-labelledby="introduction-heading">
+      <p class="eyebrow">A field guide to robotic exploration</p>
+      <h2 id="introduction-heading">Three rovers. One changing planet.</h2>
+      <p class="intro-lead">
+        Mars rovers are mobile laboratories, built to turn distant landscapes into evidence. From Spirit's first
+        journeys across Gusev Crater to Curiosity's climb through Gale Crater and Perseverance's exploration of an
+        ancient river delta, each mission has extended the questions scientists can ask about Mars.
+      </p>
       <p>
-        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Soluta laudantium laboriosam veritatis optio adipisci
-        consectetur. Aliquid omnis odit rem, neque accusantium obcaecati debitis laudantium repellendus temporibus
-        assumenda aperiam provident ex officia suscipit voluptatum, aspernatur adipisci hic, dicta unde? Incidunt velit
-        maiores repellendus, quos fugiat amet ducimus reiciendis cum ratione expedita at ex eos. Architecto consectetur
-        numquam iure dolore earum quo inventore quam facere praesentium amet quae, modi hic atque voluptatibus, aut sed
-        aperiam ipsam accusantium.
+        Their discoveries are not proof that life existed on Mars. They do show that parts of the planet once had
+        liquid water and other conditions that could have made life possible. Explore the missions below to see how
+        that picture has become more detailed over time.
       </p>
     </section>
 
-    <section id="blog" aria-labelledby="recent-posts">
-      <h2 id="recent-posts">Recent Posts</h2>
+    <section class="missions" aria-labelledby="missions-heading">
+      <h2 id="missions-heading">Follow the missions</h2>
+      <div class="mission-grid">
+        <article class="mission-card">
+          <p class="eyebrow">2004 · Gusev Crater</p>
+          <h3>Spirit</h3>
+          <p>
+            Sent to investigate rocks in a crater thought to have held water, Spirit found varied signs of past
+            water-rock interactions. Silica-rich soil near Home Plate also raised the possibility of ancient
+            hot-spring activity.
+          </p>
+          <a class="mission-link" href="spirit.html">Explore Spirit's discoveries <span aria-hidden="true">→</span></a>
+        </article>
 
-      <article class="post">
-        <header>
-          <time class="post-date" datetime="2026-01-01">January 1, 2026</time>
+        <article class="mission-card">
+          <p class="eyebrow">2012 · Gale Crater</p>
+          <h3>Curiosity</h3>
+          <p>
+            This car-sized rover landed with a chemistry lab on board. At Yellowknife Bay, it examined mudstone
+            evidence of an ancient freshwater lake with ingredients and conditions that could have supported
+            microbial life.
+          </p>
+          <a class="mission-link" href="curiosity.html">Explore Curiosity's science <span aria-hidden="true">→</span></a>
+        </article>
 
-          <figure>
-            <img src="https://placehold.co/300x200" alt="Placeholder image" />
-            <figcaption>Image Caption</figcaption>
-          </figure>
-
-          <h3><a href="#" rel="bookmark">Article Title</a></h3>
-        </header>
-
-        <p>
-          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ea placeat porro esse sit iusto exercitationem
-          provident? Inventore, aliquam temporibus? Nisi minima mollitia, ex optio alias aperiam vitae omnis nulla
-          molestias!
-        </p>
-
-        <footer class="post-meta">
-          Posted by <a href="#">Post Author</a>
-        </footer>
-      </article>
-
-      <article class="post">
-        <header>
-          <time class="post-date" datetime="2026-01-01">January 1, 2026</time>
-
-          <figure>
-            <img src="https://placehold.co/300x200" alt="Placeholder image" />
-            <figcaption>Image Caption</figcaption>
-          </figure>
-
-          <h3><a href="#" rel="bookmark">Article Title</a></h3>
-        </header>
-
-        <p>
-          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ea placeat porro esse sit iusto exercitationem
-          provident? Inventore, aliquam temporibus? Nisi minima mollitia, ex optio alias aperiam vitae omnis nulla
-          molestias!
-        </p>
-
-        <footer class="post-meta">
-          Posted by <a href="#">Post Author</a>
-        </footer>
-      </article>
-
-      <article class="post">
-        <header>
-          <time class="post-date" datetime="2026-01-01">January 1, 2026</time>
-
-          <figure>
-            <img src="https://placehold.co/300x200" alt="Placeholder image" />
-            <figcaption>Image Caption</figcaption>
-          </figure>
-
-          <h3><a href="#" rel="bookmark">Article Title</a></h3>
-        </header>
-
-        <p>
-          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ea placeat porro esse sit iusto exercitationem
-          provident? Inventore, aliquam temporibus? Nisi minima mollitia, ex optio alias aperiam vitae omnis nulla
-          molestias!
-        </p>
-
-        <footer class="post-meta">
-          Posted by <a href="#">Post Author</a>
-        </footer>
-      </article>
-
+        <article class="mission-card">
+          <p class="eyebrow">2021 · Jezero Crater</p>
+          <h3>Perseverance</h3>
+          <p>
+            Working in a crater that once held a lake, Perseverance studies rocks and collects carefully selected
+            samples. Its work connects rover exploration with the long-term goal of bringing Martian material to
+            Earth for laboratory study.
+          </p>
+          <a class="mission-link" href="https://science.nasa.gov/mission/mars-2020-perseverance/" target="_blank" rel="noopener noreferrer">
+            Visit NASA's Perseverance overview <span aria-hidden="true">↗</span>
+          </a>
+        </article>
+      </div>
     </section>
-    <section id="practice">
-      <h2>Properly Marking up an HTML Document</h2>
-      <!--(Primary Content Heading)-->
 
-      <p>This is a paragraph. <em>Often times designers</em> will use <q>Dummy Text</q> as a
-        <strong>placeholder</strong> in a document. An example of that text follows...Lorem ipsum dolor sit amet,
-        consectetuer <del>adipiscing elit</del>. Praesent volutpat
-        velit sed massa. In volutpat eros sagittis ipsum. Donec fringilla risus nec nunc. Fusce tellus arcu, blandit
-        quis, posuere in, porta vitae, lorem.</p>
+    <section class="mission-comparison" aria-labelledby="comparison-heading">
+      <h2 id="comparison-heading">How the questions have changed</h2>
+      <p>
+        Rover missions build on earlier results. The table highlights a shift from investigating signs of water to
+        examining whether ancient environments were habitable and preserving samples for closer analysis.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <caption>Three missions and their scientific focus</caption>
+          <thead>
+            <tr>
+              <th scope="col">Mission</th>
+              <th scope="col">Landing site</th>
+              <th scope="col">A key focus</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Spirit</th>
+              <td>Gusev Crater</td>
+              <td>Investigate rocks and soils shaped by past water</td>
+            </tr>
+            <tr>
+              <th scope="row">Curiosity</th>
+              <td>Gale Crater</td>
+              <td>Assess whether ancient environments could support microbial life</td>
+            </tr>
+            <tr>
+              <th scope="row">Perseverance</th>
+              <td>Jezero Crater</td>
+              <td>Study an ancient lake-and-delta system and collect rock samples</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
 
-      <p> <a href="#">Quisque feugiat arcu eget sapien</a>. <span class="foo">Aenean</span> eget ipsum id arcu bibendum
-        porttitor. Vivamus id lectus non eros eleifend aliquet.</p>
-      <p> <img src="https://thomaswallace.net/wp-content/uploads/2018/02/ualr.png" alt="UA Little Rock Logo" />Cum
-        sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Mauris volutpat. Integer
-        dignissim consequat enim. Praesent velit felis,
-        tempus malesuada, sagittis et, condimentum in, ante. Nulla lobortis, ligula sit amet laoreet sollicitudin, sem
-        arcu lacinia tellus, id lobortis arcu urna tincidunt turpis. <sup><a href="#">1</a></sup> </p>
-
-      <h3>This is a Subsection of the Primary Content</h3>
-      <!-- (Subsection I)-->
-
-      <table>
-        <caption>Grocery List</caption>
-        <thead>
-          <!--Design Time Attribute - Remove before Prodution-->
-          <tr>
-            <th scope="col">Item</th>
-            <th scope="col">Quantity</th>
-            <th scope="col">Cost</th>
-          </tr>
-        </thead>
-        <tr>
-          <td>Jolt Extra</td>
-          <td>3</td>
-          <td>.99</td>
-        </tr>
-        <tr>
-          <td>Jolt</td>
-          <td>3</td>
-          <td>.99</td>
-        </tr>
-        <tr>
-          <td>Jolt</td>
-          <td>3</td>
-          <td>.99</td>
-        </tr>
-        <tr>
-          <td>Jolt</td>
-          <td>3</td>
-          <td>.99</td>
-        </tr>
-        <tr>
-          <td>Jolt</td>
-          <td>3</td>
-          <td>.99</td>
-        </tr>
-        <tr>
-          <td>Jolt</td>
-          <td>3</td>
-          <td>.99</td>
-        </tr>
-      </table>
-
-      <p>This is a paragraph. Often times designers will use "Dummy Text" as a placeholder in a document. An example of
-        that text follows...Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Praesent volutpat velit sed massa.
-        In volutpat eros sagittis
-        ipsum. Donec fringilla risus nec nunc. Fusce tellus arcu, blandit quis, posuere in, porta vitae, lorem. Quisque
-        feugiat arcu eget sapien. Aenean eget ipsum id arcu bibendum porttitor. Vivamus id lectus non eros eleifend
-        aliquet. Cum sociis natoque
-        penatibus et magnis dis parturient montes, nascetur ridiculus mus. Mauris volutpat. Integer dignissim consequat
-        enim. Praesent velit felis, tempus malesuada, sagittis et, condimentum in, ante. Nulla lobortis, ligula sit amet
-        laoreet sollicitudin,
-        sem arcu lacinia tellus, id lobortis arcu urna tincidunt turpis.</p>
-
-      <!--This is a list of instructions.-->
-
-      <ol>
-        <li>Instruction</li>
-        <li>Instruction</li>
-        <li>Instruction</li>
-        <li>Instruction</li>
-        <li>Instruction</li>
-        <li>Instruction</li>
-      </ol>
-
-      <!--This is a list of items to purchase at the grocery store.-->
-
-      <ul>
-        <li>Ramen</li>
-        <li>Cheetos
-          <ul>
-            <li>Ramen</li>
-            <li>Cheetos</li>
-            <li>Jolt</li>
-            <li>Bread</li>
-          </ul>
-        </li>
-        <li>Jolt</li>
-        <li>Bread</li>
-      </ul>
-
-      <!--This is an Example of how we should mark up a term and its description(s)-->
-      <dl>
-        <dt>Term</dt>
-        <dd>Description 1</dd>
-        <dd>Description 2</dd>
-        <dt>Term</dt>
-        <dd>Description 1</dd>
-        <dd>Description 2</dd>
-        <dd>Description 3</dd>
-        <dd>Description 4</dd>
-        <dt>Term</dt>
-        <dd>Description 1</dd>
-      </dl>
-
-      <h4>This is a Subsection of Subsection I</h4>
-
-      <blockquote>This is a Quote. Content precedes design. Design in the absence of content is not design, it's
-        decoration. <cite>From Designing with Web Standards by Jeffery Zeldman.</cite></blockquote>
-
-      <h3>This is a Subsection of the Primary Content</h3>
-      <!--(Subsection II)-->
-
-      <p>This is a paragraph. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Praesent volutpat velit sed
-        massa. In volutpat eros sagittis ipsum. Donec fringilla risus nec nunc. Fusce tellus arcu, blandit quis, posuere
-        in, porta vitae, lorem. Quisque
-        feugiat arcu eget sapien. Aenean eget ipsum id arcu bibendum porttitor. Vivamus id lectus non eros eleifend
-        aliquet. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Mauris volutpat.
-        Integer dignissim consequat
-        enim. Praesent velit felis, tempus malesuada, sagittis et, condimentum in, ante. Nulla lobortis, ligula sit amet
-        laoreet sollicitudin, sem arcu lacinia tellus, id lobortis arcu urna tincidunt turpis. Proin adipiscing ultrices
-        dui. Duis porttitor,
-        libero ut eleifend pellentesque, risus turpis fermentum est, vel nonummy lorem est id nisl. Nulla facilisi. In
-        sagittis tortor. Vestibulum dictum leo vitae augue. Morbi in odio sed nulla luctus sodales.</p>
+    <section class="science-process" aria-labelledby="process-heading">
+      <h2 id="process-heading">How a discovery takes shape</h2>
+      <div class="process-grid">
+        <article>
+          <h3>Choose a promising place</h3>
+          <p>
+            Images taken from orbit help scientists identify ancient lakes, river deltas, layered mountains, and
+            other places where the rocks may preserve a record of past conditions.
+          </p>
+        </article>
+        <article>
+          <h3>Read the rocks</h3>
+          <p>
+            Cameras document context; instruments examine minerals and chemistry. A rover may brush or drill a
+            target to reveal material beneath the weathered surface.
+          </p>
+        </article>
+        <article>
+          <h3>Plan the next step</h3>
+          <p>
+            Communication delays prevent real-time driving. Teams review new data, choose a safe route and science
+            target, then send a sequence of commands for the rover to carry out.
+          </p>
+        </article>
+      </div>
+      <p class="closing-note">
+        The result is a growing geological record: each observation helps researchers interpret the next one and
+        compare Mars's ancient environments with the history of our own planet.
+      </p>
     </section>
   </main>
-  <aside aria-label="Sidebar">
-    <div class="container">
-
-      <article class="widget">
-        <header>
-          <h2>Sample Sidebar Item</h2>
-        </header>
-
-        <p>
-          Quisque justo erat, varius placerat fermentum vel, iaculis vel ligula...
-          <a href="#">Read More &raquo;</a>
-        </p>
-
-        <footer>Widget Footer</footer>
-      </article>
-
-      <article class="widget">
-        <header>
-          <h2>Sample Sidebar Item</h2>
-        </header>
-
-        <p>
-          Quisque justo erat, varius placerat fermentum vel, iaculis vel ligula...
-          <a href="#">Read More &raquo;</a>
-        </p>
-
-        <footer>Widget Footer</footer>
-      </article>
-
-    </div>
-  </aside>
 
   <footer class="primary">
-    <p>&copy; 2026 Autumn Archer</p>
+    <p>&copy; 2026 Autumn Archer | This website was created as a student project for educational purposes. NASA is not
+      affiliated with or endorsing this work. | Email: <a href="mailto:arch&#64;arch1010&#46;dev">arch&#64;arch1010&#46;dev</a></p>
   </footer>
 
 </body>
